@@ -1,12 +1,9 @@
-{% assign previous_group = '' %}
-{% for publication in site.data.publications %}
-  {% assign group = publication.year | default: 'Manuscripts' %}
-  {% if group != previous_group %}
-    {% unless forloop.first %}</ol>{% endunless %}
-    <h2 class="year-heading">{{ group }}</h2>
-    <ol class="publication-list">
-    {% assign previous_group = group %}
-  {% endif %}
-  {% include swiss-publication.html publication=publication %}
-  {% if forloop.last %}</ol>{% endif %}
+{% assign year_groups = site.data.publications | group_by: 'year' | sort: 'name' | reverse %}
+{% for year_group in year_groups %}
+  <h2 class="year-heading">{{ year_group.name | default: 'Manuscripts' }}</h2>
+  <ol class="publication-list">
+    {% for publication in year_group.items %}
+      {% include swiss-publication.html publication=publication %}
+    {% endfor %}
+  </ol>
 {% endfor %}
