@@ -3,13 +3,6 @@
   venue: NeurIPS
   year: 2026
   links: []
-- title: "ProbeAct: Probe-Guided Training-Free Failure Recovery in Vision-Language-Action Models"
-  authors: [Fan Zhang, Seongbin Park, Baharan Mirzasoleiman, Shariar Talebi, Nader Sehatbakhsh]
-  venue: arXiv preprint
-  year: 2026
-  links:
-    - label: arXiv
-      url: https://arxiv.org/abs/2606.09740
 - title: "Your Model Already Knows: Attention-Guided Safety Filter for Vision-Language-Action Models"
   authors: [Seongbin Park, Fan Zhang, Baharan Mirzasoleiman, Shahriar Talebi, Nader Sehatbakhsh]
   venue: arXiv preprint
@@ -56,3 +49,28 @@
   links:
     - label: PDF
       url: /files/Coded_Computation_over_Heterogeneous_Workers_with_Random_Task_Arrivals.pdf
+- title: "CATS: Coding Agents as Teachers for Specialized On-Device VLAs"
+  authors: [Hossein Khalili, Seongbin Park, Fan Zhang, Yuxin Myles Liu, Nader Sehatbakhsh]
+  venue: Manuscript under review
+  year: 2026
+  links: []
+- title: "ProbeAct: From Spatial Representations to Corrective Actions in Vision-Language-Action Models"
+  authors: [Fan Zhang, Seongbin Park, Hossein Khalili, Yuxin Myles Liu, Nader Sehatbakhsh]
+  venue: Manuscript under review
+  year: 2026
+  links: []
+- title: "RoboBound: Programmable Physical Contracts for Context-Aware Robotic Autonomy"
+  authors: [Yuxin Myles Liu, Edward Almaraz, Seongbin Park, Fan Zhang, Nader Sehatbakhsh]
+  venue: Manuscript under review
+  year: 2026
+  links: []
+- title: "ProStreamer: Learning When to Help from Egocentric Audio-Visual Streams"
+  authors: [Xu Cao, Feitong Tan, Ziqian Bai, Chong Bao, Fan Zhang, Zhongyi Zhou, James Matthew Rehg, Sean Fanello, Yinda Zhang]
+  venue: Manuscript under review
+  year: 2026
+  links: []
+- title: "EgoDual: Multi-Level Task Planning from Egocentric Video"
+  authors: [Fan Zhang, Ruihan Zhang, Xu Cao, Zihan Wang, Devin Murphy, Aveek Purohit, Nader Sehatbakhsh]
+  venue: Manuscript under review
+  year: 2026
+  links: []
