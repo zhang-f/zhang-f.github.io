@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" sizes="64x64" href="{{ '/images/strawberry-favicon-64.png' | relative_url }}">
   <link rel="shortcut icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}">
   <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }} Feed" href="{{ '/feed.xml' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/swiss.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/swiss.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
 <div class="shell">
@@ -67,10 +67,10 @@
     <section class="section hobbies" aria-labelledby="hobbies-heading">
       <h2 id="hobbies-heading">Hobbies</h2>
       <div class="hobbies-grid">
-        <img src="{{ '/images/hobbies/photography.webp' | relative_url }}" alt="Photography" width="900" height="1125" loading="lazy" decoding="async">
-        <img src="{{ '/images/hobbies/race-day.webp' | relative_url }}" alt="Formula 1" width="900" height="1125" loading="lazy" decoding="async">
-        <img src="{{ '/images/hobbies/journaling.webp' | relative_url }}" alt="Journaling" width="900" height="1125" loading="lazy" decoding="async">
-        <img src="{{ '/images/hobbies/gaming.webp' | relative_url }}" alt="Gaming" width="900" height="1125" loading="lazy" decoding="async">
+        <img src="{{ '/images/hobbies/photography.webp' | relative_url }}" alt="Photography" width="240" height="300" loading="lazy" decoding="async">
+        <img src="{{ '/images/hobbies/race-day.webp' | relative_url }}" alt="Formula 1" width="240" height="300" loading="lazy" decoding="async">
+        <img src="{{ '/images/hobbies/journaling.webp' | relative_url }}" alt="Journaling" width="240" height="300" loading="lazy" decoding="async">
+        <img src="{{ '/images/hobbies/gaming.webp' | relative_url }}" alt="Gaming" width="240" height="300" loading="lazy" decoding="async">
       </div>
     </section>
   </main>
